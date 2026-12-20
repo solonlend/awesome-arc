@@ -42,6 +42,7 @@ Mainnet opened 2026-09-16. PRs welcome.
 - [DexScreener — Arc](https://dexscreener.com/arc)
 - [GMGN — Arc](https://gmgn.ai/?chain=arc)
 - [DefiLlama](https://defillama.com) — chain key `arc`
+- [Bitpont — Arc](https://www.bitpont.com/swap/arc/usdc/eurc/) — USDC to EURC swap quotes with fees and minimum output
 
 ## Bridges & on-ramps
 
